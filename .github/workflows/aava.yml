@@ -20,7 +20,7 @@ jobs:
     steps:
       - name: Run AAVA workflow
         id: aava
-        uses: ascendionava/aava-github-action@v1
+        uses: ./
         with:
           workflow-id: ${{ github.event.inputs.workflow-id || '15654' }}
           realm-id: "185"
