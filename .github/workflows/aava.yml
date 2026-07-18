@@ -18,8 +18,9 @@ jobs:
   aava:
     runs-on: ubuntu-latest
     steps:
-     - name: Checkout repository
-       uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Run AAVA workflow
         id: aava
         uses: ./
